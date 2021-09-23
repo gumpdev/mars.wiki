@@ -16,5 +16,5 @@
 - [🎒 Inventory Module](/inventory)
 - [🍭 Items Module](/items)
 - [💯 Scoreboard Module](/scoreboard)
-- [🔊 Sound Module](/sound)
+- [🔊 Sound Module](https://github.com/GumpDev/mars/wiki/%F0%9F%94%8A-Sound-Module)
 - [📑 Tab Module](/tab)
