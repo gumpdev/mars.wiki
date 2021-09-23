@@ -1,5 +1,3 @@
-## 🛡️ ArmorStand Module
-
 Need declare ```Intent.ARMOR_STAND``` to Work 
 
 
