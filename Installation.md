@@ -1,5 +1,3 @@
-## 🔧 Installation
-
 ### Installation with maven
 First, add Mars' repository into ```pom.xml```:
 ```xml
