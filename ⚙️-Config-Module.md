@@ -4,7 +4,7 @@
 <br>
 <a id="CustomConfig"></a>
 
-#### ```CustomConfig(String name) extends [YamlConfiguration](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/configuration/file/YamlConfiguration.html)``` -> CustomConfig
+#### ```CustomConfig(String name) extends ``` [YamlConfiguration](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/configuration/file/YamlConfiguration.html) -> CustomConfig
 
   - ```name``` name of custom yml
 
