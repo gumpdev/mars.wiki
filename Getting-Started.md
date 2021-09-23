@@ -1,6 +1,3 @@
-
-## 📝 Getting Started
-
 To get started we need to start Mars and declare your intention with ```Mars.init(plugin)```, when you start Mars will register all intents events:
 ```java
 public final class Test extends JavaPlugin{
