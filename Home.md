@@ -8,7 +8,7 @@
 
 ## Topics
 - [🔧 Installation](https://github.com/GumpDev/mars/wiki/Installation)
-- [📝 Getting Started](https://github.com/GumpDev/mars/wiki/Getting-Started)
+- [📝 Getting Started](https://github.com/GumpDev/mars/wiki/%F0%9F%93%9D-Getting-Started)
 - [🛡️ ArmorStand Module](/armor-stand)
 - [💬 Chat Module](/chat)
 - [⚙️ Config Module](/config)
