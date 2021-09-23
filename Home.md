@@ -1,1 +1,20 @@
-Welcome to the mars wiki!
+<div align="center">
+    <img width="250px" src="mars.png" />
+    <h1>Mars v0.1</h1>
+    <p>Create Minecraft plugins easier, like make a plugin on earth but in mars</p>
+</div>
+
+<br>
+
+## Topics
+- [🔧 Installation](#installation)
+- [📝 Getting Started](#getting-started)
+- [🛡️ ArmorStand Module](#armor-stand)
+- [💬 Chat Module](#chat)
+- [⚙️ Config Module](#config)
+- [🖱️ Interactions Module](#interactions)
+- [🎒 Inventory Module](#inventory)
+- [🍭 Items Module](#items)
+- [💯 Scoreboard Module](#scoreboard)
+- [🔊 Sound Module](#sound)
+- [📑 Tab Module](#tab)
