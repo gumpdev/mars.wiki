@@ -13,8 +13,8 @@
 - [💬 Chat Module](https://github.com/GumpDev/mars/wiki/%F0%9F%92%AC-Chat-Module)
 - [⚙️ Config Module](https://github.com/GumpDev/mars/wiki/%E2%9A%99%EF%B8%8F-Config-Module)
 - [🖱️ Interactions Module](https://github.com/GumpDev/mars/wiki/%F0%9F%96%B1%EF%B8%8F-Interactions-Module)
-- [🎒 Inventory Module](/inventory)
-- [🍭 Items Module](/items)
-- [💯 Scoreboard Module](/scoreboard)
+- [🎒 Inventory Module]() - In Progress
+- [🍭 Items Module]() - In Progress
+- [💯 Scoreboard Module]() - In Progress
 - [🔊 Sound Module](https://github.com/GumpDev/mars/wiki/%F0%9F%94%8A-Sound-Module)
-- [📑 Tab Module](/tab)
+- [📑 Tab Module]() - In Progress
