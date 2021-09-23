@@ -1,0 +1,1 @@
+Mars it's created by [GumpDev](https://gump.dev/#/) and use some repositories like [PaperMC](https://github.com/PaperMC) and [SkullCreator](https://github.com/deanveloper/SkullCreator)
